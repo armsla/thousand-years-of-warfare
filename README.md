@@ -1,7 +1,7 @@
 # Thousand years of warfare predictor
 Estimates the year of a war-related event from its description. Covers years 1000 to 2026. Built on 11,000 events from Wikidata and Wikipedia, comparing different approaches from a TF-IDF baseline to a fine-tuned transformer.
 
-**[LIVE DEMO](URL)**: runs Ridge and Logistic Regression models. DistilBERT is not included due to resource limitations.
+**[LIVE DEMO](https://thousand-years-of-warfare.streamlit.app/)**: runs Ridge and Logistic Regression models. DistilBERT is not included due to resource limitations.
 
 | Model            | MAE (years) | Top-1 bin | Within 1 bin |
 |------------------|-------------|-----------|--------------|
